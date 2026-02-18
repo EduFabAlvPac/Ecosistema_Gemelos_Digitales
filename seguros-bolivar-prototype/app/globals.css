@@ -1,0 +1,118 @@
+@import 'tailwindcss';
+@import 'tw-animate-css';
+
+@custom-variant dark (&:is(.dark *));
+
+:root {
+  /* Seguros Bolívar Dark Theme */
+  --navy: #0A1628;
+  --navy-light: #111D2E;
+  --navy-surface: #162236;
+  --navy-elevated: #1C2A40;
+  --teal: #00BFA5;
+  --teal-dim: #007A6E;
+  --gold: #F5C842;
+  --gold-dim: #B8860B;
+  --alert-red: #EF5350;
+  --success-green: #4CAF50;
+  --bg-gray: #0A1628;
+  --border-gray: #1C2A40;
+  --text-gray: #8899AA;
+  
+  --background: #0A1628;
+  --foreground: #E8ECF0;
+  --card: #111D2E;
+  --card-foreground: #E8ECF0;
+  --popover: #162236;
+  --popover-foreground: #E8ECF0;
+  --primary: #00BFA5;
+  --primary-foreground: #0A1628;
+  --secondary: #162236;
+  --secondary-foreground: #E8ECF0;
+  --muted: #1C2A40;
+  --muted-foreground: #8899AA;
+  --accent: #F5C842;
+  --accent-foreground: #0A1628;
+  --destructive: #EF5350;
+  --destructive-foreground: #FFFFFF;
+  --border: #1C2A40;
+  --input: #1C2A40;
+  --ring: #00BFA5;
+  --chart-1: #00BFA5;
+  --chart-2: #F5C842;
+  --chart-3: #4CAF50;
+  --chart-4: #64B5F6;
+  --chart-5: #EF5350;
+  --radius: 0.75rem;
+  --sidebar: #0A1628;
+  --sidebar-foreground: #E8ECF0;
+  --sidebar-primary: #00BFA5;
+  --sidebar-primary-foreground: #0A1628;
+  --sidebar-accent: #162236;
+  --sidebar-accent-foreground: #E8ECF0;
+  --sidebar-border: #1C2A40;
+  --sidebar-ring: #00BFA5;
+}
+
+@theme inline {
+  --font-sans: var(--font-inter), 'Inter', system-ui, -apple-system, sans-serif;
+  --font-mono: 'Geist Mono', 'Geist Mono Fallback';
+  --color-navy: var(--navy);
+  --color-navy-light: var(--navy-light);
+  --color-navy-surface: var(--navy-surface);
+  --color-navy-elevated: var(--navy-elevated);
+  --color-teal: var(--teal);
+  --color-teal-dim: var(--teal-dim);
+  --color-gold: var(--gold);
+  --color-gold-dim: var(--gold-dim);
+  --color-alert-red: var(--alert-red);
+  --color-success-green: var(--success-green);
+  --color-bg-gray: var(--bg-gray);
+  --color-border-gray: var(--border-gray);
+  --color-text-gray: var(--text-gray);
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
